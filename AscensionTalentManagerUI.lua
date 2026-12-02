@@ -89,6 +89,7 @@ local function PopulateDropdowns()
         if box then
             -- Talent Dropdown (50% of box width = 146, on the right)
             local ddTalent = ctx:createDropdown({
+                    tooltip = nil,
                 parent = box,
                 options = tOpts,
                 width = 140,
@@ -305,6 +306,7 @@ local function createPromptFrame()
 
     -- Action Buttons
     promptFrame.btnIgnore = ctx:createButton({
+            tooltip = nil,
         parent = promptFrame,
         text = "Ignore (Esc)",
         width = 120, height = 32,
@@ -320,6 +322,7 @@ local function createPromptFrame()
     promptFrame.btnIgnore:SetBackdropColor(unpack(ctx.styles.colors.surfaceLight or {0.25, 0.25, 0.25, 1}))
 
     promptFrame.btnSwitch = ctx:createButton({
+            tooltip = nil,
         parent = promptFrame,
         text = "Switch (Enter)",
         width = 140, height = 32,

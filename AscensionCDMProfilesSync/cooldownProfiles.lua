@@ -59,6 +59,8 @@ function addon:CreateCooldownViewerDropdown()
     
     if self.uiContext then
         dropdownFrame = self.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionCDMProfilesSyncBtn1",
             parent = parent,
             text = "Profiles",
             onClick = function()
@@ -386,6 +388,8 @@ function addon:showCustomInputDialog(title, text, onAccept, onCancel)
         frame.inputFrame = inputFrame
         
         local saveBtn = self.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionCDMProfilesSyncBtn2",
             parent = frame,
             text = "Save",
             onClick = function()
@@ -399,6 +403,8 @@ function addon:showCustomInputDialog(title, text, onAccept, onCancel)
         saveBtn:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", 60, 15)
         
         local cancelBtn = self.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionCDMProfilesSyncBtn3",
             parent = frame,
             text = "Cancel",
             onClick = function()
